@@ -3,7 +3,7 @@ class AppConstants {
   // Chrome / Web:        'http://localhost:3000'
   // Android emulator:   'http://10.0.2.2:3000'
   // Real phone (WiFi):  'http://YOUR-PC-IP:3000'
-  static const String baseUrl = 'http://localhost:3000';
+  static const String baseUrl = 'https://smart-student-planner-seven.vercel.app';
 
   static const String tokenKey = 'auth_token';
   static const List<String> priorities = ['low', 'medium', 'high'];
