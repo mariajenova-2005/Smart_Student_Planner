@@ -20,10 +20,17 @@ class _DashboardScreenState extends State<DashboardScreen> {
   void initState() {
     super.initState();
 
-    Future.microtask(() {
+        Future.microtask(() {
       Provider.of<TaskProvider>(context, listen: false).loadTasks();
     });
-  
+  }
+
+  String _greeting() {
+    final h = DateTime.now().hour;
+    if (h < 12) return 'Good morning';
+    if (h < 17) return 'Good afternoon';
+    return 'Good evening';
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -161,7 +168,6 @@ class _DashboardScreenState extends State<DashboardScreen> {
       ),
     );
   }
-}
 }
 
 class _StatCard extends StatelessWidget {
